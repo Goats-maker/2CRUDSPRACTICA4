@@ -1,0 +1,13 @@
+C:\Users\cjfac\source\repos\GUIA7PRACTICA4\GUIA7PRACTICA4\bin\Debug\GUIA7PRACTICA4.exe.config
+C:\Users\cjfac\source\repos\GUIA7PRACTICA4\GUIA7PRACTICA4\bin\Debug\GUIA7PRACTICA4.exe
+C:\Users\cjfac\source\repos\GUIA7PRACTICA4\GUIA7PRACTICA4\bin\Debug\GUIA7PRACTICA4.pdb
+C:\Users\cjfac\source\repos\GUIA7PRACTICA4\GUIA7PRACTICA4\obj\Debug\GUIA7PRACTICA4.csproj.AssemblyReference.cache
+C:\Users\cjfac\source\repos\GUIA7PRACTICA4\GUIA7PRACTICA4\obj\Debug\GUIA7PRACTICA4.Form1.resources
+C:\Users\cjfac\source\repos\GUIA7PRACTICA4\GUIA7PRACTICA4\obj\Debug\GUIA7PRACTICA4.Form2.resources
+C:\Users\cjfac\source\repos\GUIA7PRACTICA4\GUIA7PRACTICA4\obj\Debug\GUIA7PRACTICA4.Properties.Resources.resources
+C:\Users\cjfac\source\repos\GUIA7PRACTICA4\GUIA7PRACTICA4\obj\Debug\GUIA7PRACTICA4.csproj.GenerateResource.cache
+C:\Users\cjfac\source\repos\GUIA7PRACTICA4\GUIA7PRACTICA4\obj\Debug\GUIA7PRACTICA4.csproj.CoreCompileInputs.cache
+C:\Users\cjfac\source\repos\GUIA7PRACTICA4\GUIA7PRACTICA4\obj\Debug\GUIA7PRACTICA4.exe
+C:\Users\cjfac\source\repos\GUIA7PRACTICA4\GUIA7PRACTICA4\obj\Debug\GUIA7PRACTICA4.pdb
+C:\Users\cjfac\source\repos\GUIA7PRACTICA4\GUIA7PRACTICA4\obj\Debug\GUIA7PRACTICA4.Form3.resources
+C:\Users\cjfac\source\repos\GUIA7PRACTICA4\GUIA7PRACTICA4\obj\Debug\GUIA7PRACTICA4.Form4.resources
